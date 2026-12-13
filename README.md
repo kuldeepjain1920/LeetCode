@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kuldeepjain1920/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/kuldeepjain1920/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/kuldeepjain1920/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/kuldeepjain1920/LeetCode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/kuldeepjain1920/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kuldeepjain1920/LeetCode/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -204,4 +206,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/kuldeepjain1920/LeetCode/tree/master/0225-implement-stack-using-queues) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->

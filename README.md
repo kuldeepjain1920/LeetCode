@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/kuldeepjain1920/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/kuldeepjain1920/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/kuldeepjain1920/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0705-design-hashset](https://github.com/kuldeepjain1920/LeetCode/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/kuldeepjain1920/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/kuldeepjain1920/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kuldeepjain1920/LeetCode/tree/master/0242-valid-anagram) |
+| [0705-design-hashset](https://github.com/kuldeepjain1920/LeetCode/tree/master/0705-design-hashset) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/kuldeepjain1920/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kuldeepjain1920/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/kuldeepjain1920/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0705-design-hashset](https://github.com/kuldeepjain1920/LeetCode/tree/master/0705-design-hashset) |
 ## Recursion
 |  |
 | ------- |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/kuldeepjain1920/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0303-range-sum-query-immutable](https://github.com/kuldeepjain1920/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0705-design-hashset](https://github.com/kuldeepjain1920/LeetCode/tree/master/0705-design-hashset) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -238,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/kuldeepjain1920/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/kuldeepjain1920/LeetCode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
